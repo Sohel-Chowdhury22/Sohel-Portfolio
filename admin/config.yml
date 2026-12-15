@@ -1,0 +1,38 @@
+# Decap CMS settings for your portfolio.
+# 1) Replace YOUR-GITHUB-USERNAME below with your GitHub username.
+# 2) Keep the repository name the same as the one you create (sohel-portfolio).
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/sohel-portfolio
+  branch: main
+
+# Where uploaded images are stored in the repository, and their address on the site
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "site"
+    label: "Portfolio content"
+    files:
+      - name: "content"
+        label: "Projects & Gallery"
+        file: "content/site.json"
+        fields:
+          - label: "Projects"
+            name: "projects"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Tag (e.g. 1st Place, In progress) — optional", name: "note", widget: "string", required: false }
+              - { label: "Image", name: "image", widget: "image" }
+              - { label: "Website link — optional", name: "link", widget: "string", required: false }
+              - { label: "Image description (for screen readers)", name: "alt", widget: "string", required: false }
+              - { label: "Image focus point (e.g. 50% 50%) — optional", name: "focus", widget: "string", required: false, default: "50% 50%" }
+          - label: "Gallery photos (photo ring)"
+            name: "gallery"
+            widget: "list"
+            summary: "{{fields.alt}}"
+            fields:
+              - { label: "Photo", name: "image", widget: "image" }
+              - { label: "Photo description", name: "alt", widget: "string", required: false }
