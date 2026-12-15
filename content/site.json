@@ -1,0 +1,70 @@
+{
+  "projects": [
+    {
+      "title": "Bed Koi",
+      "note": "",
+      "image": "/images/projects/bed-koi.webp",
+      "link": "https://bedkoi.com/",
+      "alt": "Bed Koi — find and book emergency hospital beds",
+      "focus": "40% 50%"
+    },
+    {
+      "title": "Mujib Store",
+      "note": "",
+      "image": "/images/projects/mujib-store.webp",
+      "link": "https://mujib-store.netlify.app/#all",
+      "alt": "Mujib Store — neighbourhood grocery website",
+      "focus": "30% 50%"
+    },
+    {
+      "title": "Eco Kit",
+      "note": "1st Place",
+      "image": "/images/projects/eco-kit.webp",
+      "link": "",
+      "alt": "Eco Kit — products made from waste paper",
+      "focus": "50% 62%"
+    },
+    {
+      "title": "Tea Cultivation Research",
+      "note": "In progress",
+      "image": "/images/projects/tea-research.webp",
+      "link": "",
+      "alt": "Morning light over a tea garden",
+      "focus": "50% 60%"
+    },
+    {
+      "title": "Operational Efficiency of Bank Asia",
+      "note": "Report in progress",
+      "image": "/images/projects/bank-asia-report.webp",
+      "link": "",
+      "alt": "Bank Asia logo",
+      "focus": "50% 50%"
+    }
+  ],
+  "gallery": [
+    {
+      "image": "/images/gallery/employee-of-the-month.webp",
+      "alt": "Sohel holding his Employee of the Month trophy at ASH Devs"
+    },
+    {
+      "image": "/images/gallery/leo-handover.webp",
+      "alt": "Leo club change handover ceremony"
+    },
+    {
+      "image": "/images/gallery/pciu-award.webp",
+      "alt": "Award presentation at Port City International University"
+    },
+    {
+      "image": "/images/gallery/ashdevs-meeting.webp",
+      "alt": "With the ASH Devs team at a client meeting"
+    },
+    {
+      "image": "/images/gallery/leo-award-certificate.webp",
+      "alt": "Leo club award and membership certificate"
+    },
+    {
+      "image": "/images/gallery/leo-leadership-training.webp",
+      "alt": "NextGen Leo Leadership Training"
+    }
+  ]
+}
